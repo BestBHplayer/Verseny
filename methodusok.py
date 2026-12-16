@@ -1,4 +1,5 @@
 import random
+import time
 
 
 doboKocka = 0
@@ -24,3 +25,32 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO = dobas(doboKocka) + ugyesseg
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
+
+def into():
+    print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
+    time.sleep(5)
+    print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
+    time.sleep(5)
+    print("\nMiután öt percet haladtál lassan az alagútban, egy kőasztalhoz érsz, amely a bal oldali fal mellett áll.")
+    time.sleep(6)
+    print("\nHat doboz van rajta, egyikükre a te neved festették.")
+    time.sleep(5)
+
+def error1():
+    print("\nRossz helyre lapoztál! A játék véget ért.")
+
+def pg270():
+    print("\nA doboz teteje könnyedén nyílik.")
+    time.sleep(3)
+    print("\nBenne két aranypénzt találsz, és egy üzenetet, amely egy kis pergamenen neked szól.")
+    time.sleep(5)
+    print("\nElőbb zsebre vágod az aranyakat, aztán elolvasod az üzenetet:")
+    time.sleep(4)
+    print("\n- „Jól tetted. Legalább volt annyi eszed, hogy megállj és elfogadd az ajándékot.")
+    time.sleep(5)
+    print("\nMost azt tanácsolom neked, hogy keress és használj különféle tárgyakat, ha sikerrel akarsz áthaladni Halállabirintusomon.”")
+    time.sleep(7)
+    print("\nAzaláírás Szukumvit.")
+    time.sleep(2)
+    print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
+    time.sleep(5)

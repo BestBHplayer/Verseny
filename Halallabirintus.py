@@ -1,35 +1,64 @@
 import methodusok
 
+skip = input("Szeretnéd kihanyni a bevezetőt? (i/n): ")
 
+if skip == "n":
+    methodusok.into()
+
+lapozas = int(input("\nHa kiakarod nyitni a dobozt, lapozz a 270-re. Ha inkább tovább haladsz észak felé, lapozz a 66-ra. "))
+
+if lapozas != 270 and lapozas != 66:
+    methodusok.error1()
+    exit()
+elif lapozas == 270:
+    methodusok.pg270()
+    lapozas = int(input("\nLapozz a 66-ra. "))
+    
+
+# Változók
 doboKocka = 0
+
 ugyesseg = 0
 eletero = 0
 szerencse = 0
+
 enemyTAMADOERO = 0
 tamadoero = 0
 
+
+# -------------------------
+# KARAKTER TULAJDONSÁGOK
+# -------------------------
+
+# Életerő
 input("Nyomj egy gombot az életerő dobáshoz!")
-doboKocka = methodusok.dobas(doboKocka)
-eletero = doboKocka + 6
+eletero = methodusok.dobas(doboKocka) + 6
 print("Az életerő dobás eredménye:", eletero)
-doboKocka = 0
 
-input("Nyomj egy gombot az ügyesség dobáshoz!")
-doboKocka = methodusok.dobas(doboKocka)
-ugyesseg = doboKocka + 6
+
+# Ügyesség
+input("\nNyomj egy gombot az ügyesség dobáshoz!")
+ugyesseg = methodusok.dobas(doboKocka) + 6
 print("Az ügyesség dobás eredménye:", ugyesseg)
-doboKocka = 0
 
-input("Nyomj egy gombot a szerencse dobáshoz!")
-doboKocka = methodusok.dobas(doboKocka)
-szerencse = doboKocka + 6
+
+# Szerencse
+input("\nNyomj egy gombot a szerencse dobáshoz!")
+szerencse = methodusok.dobas(doboKocka) + 6
 print("A szerencse dobás eredménye:", szerencse)
-doboKocka = 0
 
-input("Nyomj egy gombot hogy két kockával a teremtmény nevében dobj támadó erőért!")
+
+# -------------------------
+# TÁMADÓERŐ
+# -------------------------
+
+# Teremtmény támadóereje
+input("\nNyomj egy gombot, hogy két kockával a teremtmény nevében dobj támadóerőért!")
 enemyTAMADOERO = methodusok.enemyTamadoero(enemyTAMADOERO)
-print("A teremtmény támadó ereje:", enemyTAMADOERO)
+print("A teremtmény támadóereje:", enemyTAMADOERO)
 
-input("Nyomj egy gombot hogy két kockával a te nevedben dobj támadó erőért!")
+
+# Saját támadóerő
+input("\nNyomj egy gombot, hogy két kockával a te nevedben dobj támadóerőért!")
 tamadoero = methodusok.tamadoero(ugyesseg)
-print("A te támadó erőd:", tamadoero)
+print("A te támadóerőd:", tamadoero)
