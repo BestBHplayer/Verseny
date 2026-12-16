@@ -23,5 +23,4 @@ input("Nyomj egy gombot a szerencse dobáshoz!")
 methodusok.dobas(doboKocka)
 szerencse = doboKocka + 6
 print("A szerencse dobás eredménye:", szerencse)
-
 doboKocka = 0
