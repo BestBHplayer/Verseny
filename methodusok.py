@@ -1,5 +1,10 @@
 import random
+<<<<<<< HEAD
+import msvcrt
+import sys
+=======
 import time
+>>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
 
 
 doboKocka = 0
@@ -26,7 +31,34 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
 
+<<<<<<< HEAD
 def pg1():
+=======
+<<<<<<< HEAD
+
+def nyomj_barmely_gombot(szoveg):
+    print(szoveg)
+    if sys.stdin.isatty():
+        msvcrt.getch()
+    else:
+        input()
+
+
+def valassz_gombot(szoveg):
+    print(szoveg)
+    if sys.stdin.isatty():
+        gomb = msvcrt.getch()
+        if gomb in (b"1", b"2"):
+            return gomb.decode()
+        return ""
+
+    valasz = input()
+    if valasz in ("1", "2"):
+        return valasz
+    return ""
+=======
+def into():
+>>>>>>> 9b79f188d9a4fb02782fd2fb3089940baa6c80d4
     print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
     time.sleep(5)
     print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
@@ -52,5 +84,11 @@ def pg270():
     time.sleep(7)
     print("\nAz aláírás Szukumvit.")
     time.sleep(2)
+<<<<<<< HEAD
     print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mész észak felé.")
     time.sleep(5)
+=======
+    print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
+    time.sleep(5)
+>>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
+>>>>>>> 9b79f188d9a4fb02782fd2fb3089940baa6c80d4
