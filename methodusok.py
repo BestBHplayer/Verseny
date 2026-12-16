@@ -26,7 +26,7 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
 
-def into():
+def pg1():
     print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
     time.sleep(5)
     print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
@@ -50,7 +50,7 @@ def pg270():
     time.sleep(5)
     print("\nMost azt tanácsolom neked, hogy keress és használj különféle tárgyakat, ha sikerrel akarsz áthaladni Halállabirintusomon.”")
     time.sleep(7)
-    print("\nAzaláírás Szukumvit.")
+    print("\nAz aláírás Szukumvit.")
     time.sleep(2)
-    print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
+    print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mész észak felé.")
     time.sleep(5)

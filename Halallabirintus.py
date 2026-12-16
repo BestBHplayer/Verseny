@@ -2,17 +2,24 @@ import methodusok
 
 skip = input("Szeretnéd kihanyni a bevezetőt? (i/n): ")
 
-if skip == "n":
-    methodusok.into()
+if skip != "i" and skip != "n":
+    methodusok.error1()
+    exit()
+
+elif skip == "n":
+    methodusok.pg1()
 
 lapozas = int(input("\nHa kiakarod nyitni a dobozt, lapozz a 270-re. Ha inkább tovább haladsz észak felé, lapozz a 66-ra. "))
 
 if lapozas != 270 and lapozas != 66:
     methodusok.error1()
     exit()
-elif lapozas == 270:
+
+if lapozas == 270:
     methodusok.pg270()
     lapozas = int(input("\nLapozz a 66-ra. "))
+
+
     
 
 # Változók
