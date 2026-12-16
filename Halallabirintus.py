@@ -1,5 +1,10 @@
 import methodusok
 import random
+import tkinter as tk
+
+ablak = tk.Tk()
+ablak.title("Halállabirintus")
+ablak.geometry("800x600")
 
 doboKocka = 0
 
@@ -21,7 +26,7 @@ if skip != "i" and skip != "n":
     exit()
 
 elif skip == "n":
-    methodusok.pg1()
+    methodusok.pg1(ablak)
 
 lapozas = int(input("\nHa kiakarod nyitni a dobozt, lapozz a 270-re. Ha inkább tovább haladsz észak felé, lapozz a 66-ra. "))
 
@@ -29,8 +34,8 @@ if lapozas != 270 and lapozas != 66:
     methodusok.error1()
     exit()
 
-if lapozas == 270:
-    methodusok.pg270()
+elif lapozas == 270:
+    methodusok.pg270(ablak)
     lapozas = int(input("\nLapozz a 66-ra. "))
 
 
@@ -164,3 +169,5 @@ print("A te szerencséd:", szerencse)
 input("\nNyomj egy gombot, hogy két kockával a te nevedben dobj támadóerőért!")
 tamadoero = methodusok.tamadoero(ugyesseg)
 print("A te támadóerőd:", tamadoero)
+
+tk.mainloop()
