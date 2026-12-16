@@ -2,17 +2,16 @@ import random
 
 doboKocka = 0
 ugyesseg = 0
+enemyTAMADOERO = 0
 
-class enemy:
-    def UGYESSEG():
-        ugyesseg = random.randint(0, 10)
-
-def harc():
-    enemy.UGYESSEG()
+def enemyTamadoero(enemyTAMADOERO):
+    enemyTAMADOERO = 0
+    enemyUGYESSEG = random.randint(0, 10)
     dobas(doboKocka)
     enemyUGYESSEG += doboKocka
     dobas(doboKocka)
     enemyUGYESSEG += doboKocka
+    enemyTAMADOERO += enemyUGYESSEG
 
 def tamadoero():
     input("Nyomj egy gombot a támadóerő dobáshoz két kockával!")
