@@ -2,6 +2,8 @@ import random
 import msvcrt
 import sys
 import time
+import tkinter as tk
+from tkinter import messagebox as mb
 
 
 doboKocka = 0
@@ -50,40 +52,31 @@ def valassz_gombot(szoveg):
     return ""
 
 
-def pg1():
-    print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
+def pg1(ablak):
+    tk.Label(ablak, text="\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.").pack()
     time.sleep(5)
-    print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
+    tk.Label(ablak, text="\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.").pack()
     time.sleep(5)
-    print("\nMiután öt percet haladtál lassan az alagútban, egy kőasztalhoz érsz, amely a bal oldali fal mellett áll.")
+    tk.Label(ablak, text="\nMiután öt percet haladtál lassan az alagútban, egy kőasztalhoz érsz, amely a bal oldali fal mellett áll.").pack()
     time.sleep(6)
-    print("\nHat doboz van rajta, egyikükre a te neved festették.")
+    tk.Label(ablak, text="\nHat doboz van rajta, egyikükre a te neved festették.").pack()
     time.sleep(5)
 
 def error1():
-    print("\nRossz helyre lapoztál! A játék véget ért.")
+    mb.showerror("Hiba", "\nRossz helyre lapoztál! A játék véget ért.")
 
-def pg270():
-    print("\nA doboz teteje könnyedén nyílik.")
+def pg270(ablak):
+    tk.Label(ablak, text="\nA doboz teteje könnyedén nyílik.").pack()
     time.sleep(3)
-    print("\nBenne két aranypénzt találsz, és egy üzenetet, amely egy kis pergamenen neked szól.")
+    tk.Label(ablak, text="\nBenne két aranypénzt találsz, és egy üzenetet, amely egy kis pergamenen neked szól.").pack()
     time.sleep(5)
-    print("\nElőbb zsebre vágod az aranyakat, aztán elolvasod az üzenetet:")
+    tk.Label(ablak, text="\nElőbb zsebre vágod az aranyakat, aztán elolvasod az üzenetet:").pack()
     time.sleep(4)
-    print("\n- „Jól tetted. Legalább volt annyi eszed, hogy megállj és elfogadd az ajándékot.")
+    tk.Label(ablak, text="\n- „Jól tetted. Legalább volt annyi eszed, hogy megállj és elfogadd az ajándékot.").pack()
     time.sleep(5)
-    print("\nMost azt tanácsolom neked, hogy keress és használj különféle tárgyakat, ha sikerrel akarsz áthaladni Halállabirintusomon.”")
+    tk.Label(ablak, text="\nMost azt tanácsolom neked, hogy keress és használj különféle tárgyakat, ha sikerrel akarsz áthaladni Halállabirintusomon.”").pack()
     time.sleep(7)
-    print("\nAz aláírás Szukumvit.")
+    tk.Label(ablak, text="\nAz aláírás Szukumvit.").pack()
     time.sleep(2)
-    print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mész észak felé.")
+    tk.Label(ablak, text="\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mész észak felé.").pack()
     time.sleep(5)
-    print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
-    time.sleep(5)
-
-def kerdez_igen_nem(szoveg):
-    while True:
-        valasz = input(szoveg).strip().casefold()
-        if valasz in ("igen", "nem"):
-            return valasz
-        print("Nem jó válasz. Írd be, hogy igen vagy nem.")
