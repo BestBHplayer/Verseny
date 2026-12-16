@@ -30,13 +30,11 @@ kockazat = 0
 sebzes = 2
 nyert = False
 
-<<<<<<< HEAD
 enemyELETERO = random.randint(5, 7)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az életerő dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 eletero = doboKocka + 6
-=======
 
 # -------------------------
 # KARAKTER TULAJDONSÁGOK
@@ -45,36 +43,27 @@ eletero = doboKocka + 6
 # Életerő
 input("Nyomj egy gombot az életerő dobáshoz!")
 eletero = methodusok.dobas(doboKocka) + 6
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
 print("Az életerő dobás eredménye:", eletero)
 
-<<<<<<< HEAD
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az ügyesség dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 ugyesseg = doboKocka + 6
-=======
 
 # Ügyesség
 input("\nNyomj egy gombot az ügyesség dobáshoz!")
 ugyesseg = methodusok.dobas(doboKocka) + 6
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
 print("Az ügyesség dobás eredménye:", ugyesseg)
 
-<<<<<<< HEAD
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot a szerencse dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 szerencse = doboKocka + 6
-=======
 
 # Szerencse
 input("\nNyomj egy gombot a szerencse dobáshoz!")
 szerencse = methodusok.dobas(doboKocka) + 6
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
 print("A szerencse dobás eredménye:", szerencse)
 
-<<<<<<< HEAD
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot hogy két kockával a teremtmény nevében dobj támadó erőért!")
-=======
 
 # -------------------------
 # TÁMADÓERŐ
@@ -82,11 +71,9 @@ methodusok.nyomj_barmely_gombot("Nyomj egy gombot hogy két kockával a teremtm�
 
 # Teremtmény támadóereje
 input("\nNyomj egy gombot, hogy két kockával a teremtmény nevében dobj támadóerőért!")
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
 enemyTAMADOERO = methodusok.enemyTamadoero(enemyTAMADOERO)
 print("A teremtmény támadóereje:", enemyTAMADOERO)
 
-<<<<<<< HEAD
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot hogy két kockával a te nevedben dobj támadó erőért!")
 tamadoero = methodusok.tamadoero(ugyesseg)
 print("A te támadó erőd:", tamadoero)
@@ -173,10 +160,8 @@ else:
 print("A teremtmény életereje:", enemyELETERO)
 print("A te életerőd:", eletero)
 print("A te szerencséd:", szerencse)
-=======
 
 # Saját támadóerő
 input("\nNyomj egy gombot, hogy két kockával a te nevedben dobj támadóerőért!")
 tamadoero = methodusok.tamadoero(ugyesseg)
 print("A te támadóerőd:", tamadoero)
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb

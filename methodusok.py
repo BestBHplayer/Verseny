@@ -1,10 +1,7 @@
 import random
-<<<<<<< HEAD
 import msvcrt
 import sys
-=======
 import time
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
 
 
 doboKocka = 0
@@ -31,7 +28,6 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
 
-<<<<<<< HEAD
 
 def nyomj_barmely_gombot(szoveg):
     print(szoveg)
@@ -53,7 +49,6 @@ def valassz_gombot(szoveg):
     if valasz in ("1", "2"):
         return valasz
     return ""
-=======
 def into():
     print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
     time.sleep(5)
@@ -82,4 +77,3 @@ def pg270():
     time.sleep(2)
     print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
     time.sleep(5)
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
