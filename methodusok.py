@@ -2,8 +2,12 @@ import random
 
 doboKocka = 0
 
+class enemy:
+    def UGYESSEG():
+        ugyesseg = random.randint(0, 10)
+
 def harc():
-    enemyUGYESSEG = random.randint(0, 10)
+    enemy.UGYESSEG()
     dobas(doboKocka)
     enemyUGYESSEG += doboKocka
     dobas(doboKocka)
