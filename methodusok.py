@@ -13,7 +13,12 @@ def harc():
     dobas(doboKocka)
     enemyUGYESSEG += doboKocka
 
-
+def tamadoero():
+    input("Nyomj egy gombot a támadóerő dobáshoz két kockával!")
+    dobas(doboKocka)
+    tamadoero+= doboKocka+ugyesseg
+    dobas(doboKocka)
+    tamadoero+=doboKocka
 
 def dobas(doboKocka):
     doboKocka = random.randint(1, 6)
