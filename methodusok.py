@@ -1,4 +1,6 @@
 import random
+import msvcrt
+import sys
 
 
 doboKocka = 0
@@ -24,3 +26,25 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO = dobas(doboKocka) + ugyesseg
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
+
+
+def nyomj_barmely_gombot(szoveg):
+    print(szoveg)
+    if sys.stdin.isatty():
+        msvcrt.getch()
+    else:
+        input()
+
+
+def valassz_gombot(szoveg):
+    print(szoveg)
+    if sys.stdin.isatty():
+        gomb = msvcrt.getch()
+        if gomb in (b"1", b"2"):
+            return gomb.decode()
+        return ""
+
+    valasz = input()
+    if valasz in ("1", "2"):
+        return valasz
+    return ""
