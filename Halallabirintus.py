@@ -36,34 +36,21 @@ if lapozas == 270:
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az életerő dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 eletero = doboKocka + 6
-
-
-input("Nyomj egy gombot az életerő dobáshoz!")
-eletero = methodusok.dobas(doboKocka) + 6
 print("Az életerő dobás eredménye:", eletero)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az ügyesség dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 ugyesseg = doboKocka + 6
-
-
-input("\nNyomj egy gombot az ügyesség dobáshoz!")
-ugyesseg = methodusok.dobas(doboKocka) + 6
 print("Az ügyesség dobás eredménye:", ugyesseg)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot a szerencse dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 szerencse = doboKocka + 6
-
-
-input("\nNyomj egy gombot a szerencse dobáshoz!")
-szerencse = methodusok.dobas(doboKocka) + 6
 print("A szerencse dobás eredménye:", szerencse)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot hogy két kockával a teremtmény nevében dobj támadó erőért!")
 
 
-input("\nNyomj egy gombot, hogy két kockával a teremtmény nevében dobj támadóerőért!")
 enemyTAMADOERO = methodusok.enemyTamadoero(enemyTAMADOERO)
 print("A teremtmény támadóereje:", enemyTAMADOERO)
 
@@ -153,8 +140,3 @@ else:
 print("A teremtmény életereje:", enemyELETERO)
 print("A te életerőd:", eletero)
 print("A te szerencséd:", szerencse)
-
-
-input("\nNyomj egy gombot, hogy két kockával a te nevedben dobj támadóerőért!")
-tamadoero = methodusok.tamadoero(ugyesseg)
-print("A te támadóerőd:", tamadoero)
