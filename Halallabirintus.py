@@ -94,9 +94,8 @@ elif tamadoero < enemyTAMADOERO:
 if nyert:
     print("Felhasználhatod a szerencséd hogy tovabbi sebeket ejts a teremtményen de ne feledd minden eggyes használat után csökken a szerencséd!")
     enemyELETERO -= sebzes
-    valasz = methodusok.valassz_gombot("Nyomj 1-est ha szeretnél szerencsét próbálni és 2 kockával dobni, vagy 2-est ha nem!")
-    kockazat = int(valasz) if valasz else 0
-    if kockazat == 1:
+    valasz = methodusok.kerdez_igen_nem("Szeretnél szerencsét próbálni? Írd be: igen vagy nem: ")
+    if valasz == "igen":
         doboKocka += methodusok.dobas(doboKocka)
         doboKocka += methodusok.dobas(doboKocka)
         if doboKocka < szerencse:
@@ -107,19 +106,16 @@ if nyert:
             print("Sajnos nem volt szerencséd!")
             szerencse -= 1
             enemyELETERO -= 1
-    elif kockazat == 2:
+    elif valasz == "nem":
         print("Nem próbáltad meg a szerencséd!")
-    else:
-        print("Nem nyomtál 1-est vagy 2-est ezért nem próbáltad meg a szerencséd!")
 
     kockazat = 0
 else:
     print("Sajnos a teremtmény erősebb volt, mint te, így megsebezett!")
     eletero -= sebzes
     print("Felhasználhatod a szerencséd hogy csökkentsd a támadást de lehet rosszul fog elsülni ne feledd minden eggyes használat utaán csökken a szerencséd!")
-    valasz = methodusok.valassz_gombot("Nyomj 1-est ha szeretnél szerencsét próbálni és 2 kockával dobni, vagy 2-est ha nem!")
-    kockazat = int(valasz) if valasz else 0
-    if kockazat == 1:
+    valasz = methodusok.kerdez_igen_nem("Szeretnél szerencsét próbálni? Írd be: igen vagy nem: ")
+    if valasz == "igen":
         doboKocka += methodusok.dobas(doboKocka)
         doboKocka += methodusok.dobas(doboKocka)
         if doboKocka < szerencse:
@@ -130,10 +126,8 @@ else:
             print("Sajnos nem volt szerencséd!")
             szerencse -= 1
             enemyELETERO -= 1
-    elif kockazat == 2:
+    elif valasz == "nem":
         print("Nem próbáltad meg a szerencséd!")
-    else:
-        print("Nem nyomtál 1-est vagy 2-est ezért nem próbáltad meg a szerencséd!")
 
     kockazat = 0
 

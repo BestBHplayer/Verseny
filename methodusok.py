@@ -80,3 +80,10 @@ def pg270():
     time.sleep(5)
     print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
     time.sleep(5)
+
+def kerdez_igen_nem(szoveg):
+    while True:
+        valasz = input(szoveg).strip().casefold()
+        if valasz in ("igen", "nem"):
+            return valasz
+        print("Nem jó válasz. Írd be, hogy igen vagy nem.")
