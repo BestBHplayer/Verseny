@@ -1,6 +1,7 @@
 import random
 
 doboKocka = 0
+ugyesseg = 0
 
 class enemy:
     def UGYESSEG():
