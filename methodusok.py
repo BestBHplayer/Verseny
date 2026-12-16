@@ -28,13 +28,11 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 def pg1():
-=======
-<<<<<<< HEAD
-=======
->>>>>>> 8ce6e8ba1f36e8ccb5a74fb5a2843de7a038146d
+    print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
+    time.sleep(5)
+    print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
+    time.sleep(5)
 
 def nyomj_barmely_gombot(szoveg):
     print(szoveg)
@@ -57,7 +55,6 @@ def valassz_gombot(szoveg):
         return valasz
     return ""
 def into():
->>>>>>> 9b79f188d9a4fb02782fd2fb3089940baa6c80d4
     print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
     time.sleep(5)
     print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
@@ -83,14 +80,7 @@ def pg270():
     time.sleep(7)
     print("\nAz aláírás Szukumvit.")
     time.sleep(2)
-<<<<<<< HEAD
     print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mész észak felé.")
     time.sleep(5)
-=======
     print("\nMegjegyzed a tanácsot, apródarabokra téped a pergament, és tovább mészészak felé.")
     time.sleep(5)
-<<<<<<< HEAD
->>>>>>> 3c5535af69cbb3b99e388d4029f9666e58c0a5bb
->>>>>>> 9b79f188d9a4fb02782fd2fb3089940baa6c80d4
-=======
->>>>>>> 8ce6e8ba1f36e8ccb5a74fb5a2843de7a038146d
