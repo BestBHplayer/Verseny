@@ -28,12 +28,6 @@ def tamadoero(ugyesseg=0):
     playerTAMADOERO += dobas(doboKocka)
     return playerTAMADOERO
 
-def pg1():
-    print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
-    time.sleep(5)
-    print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
-    time.sleep(5)
-
 def nyomj_barmely_gombot(szoveg):
     print(szoveg)
     if sys.stdin.isatty():
@@ -54,7 +48,9 @@ def valassz_gombot(szoveg):
     if valasz in ("1", "2"):
         return valasz
     return ""
-def into():
+
+
+def pg1():
     print("\nEgy versenyre nevezel, aminek a lényege, hogy át kell kelni a halállabirintuson.")
     time.sleep(5)
     print("\nA labirintusban tárgyakat találhatsz és szörnyekkel kell harcoljál.")
