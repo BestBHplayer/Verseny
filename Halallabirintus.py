@@ -449,7 +449,7 @@ class Halallabirintus:
 
     def eletero_dobas(self):
 
-        self.eletero = methodusok.dobas(0) + 6
+        self.eletero = methodusok.dobas() + 6
 
         self.szoveg_frissites(
             f"Az életerő dobás eredménye: {self.eletero}"
@@ -464,7 +464,7 @@ class Halallabirintus:
 
     def ugyesseg_dobas(self):
 
-        self.ugyesseg = methodusok.dobas(0) + 6
+        self.ugyesseg = methodusok.dobas() + 6
 
         self.szoveg_frissites(
             f"Az ügyesség dobás eredménye: {self.ugyesseg}"
@@ -479,7 +479,7 @@ class Halallabirintus:
 
     def szerencse_dobas(self):
 
-        self.szerencse = methodusok.dobas(0) + 6
+        self.szerencse = methodusok.dobas() + 6
 
         if self.kezdo_adatok is None:
             self.kezdo_adatok = {
@@ -518,7 +518,7 @@ class Halallabirintus:
         self.gombok_torlese()
         self.hatter_beallitasa("387")
 
-        self.enemyTAMADOERO = methodusok.enemyTamadoero(0)
+        self.enemyTAMADOERO = methodusok.enemyTamadoero()
 
         self.szoveg_frissites(
             f"A teremtmény támadóereje: {self.enemyTAMADOERO}"
@@ -634,12 +634,9 @@ class Halallabirintus:
             self.gomb("Tovább", self.harci_vegeredmeny)
             return
 
-        dobas_ertek = (
-            methodusok.dobas(0) +
-            methodusok.dobas(0)
-        )
+        sikeres, dobas_ertek = methodusok.szerencseproba(self.szerencse)
 
-        if dobas_ertek < self.szerencse:
+        if sikeres:
 
             self.szoveg_frissites(
                 f"Szerencséd volt!\n\n"
@@ -736,6 +733,7 @@ class Halallabirintus:
 # PROGRAM INDÍTÁSA
 # ----------------------------------
 
-ablak = tk.Tk()
-jatek = Halallabirintus(ablak)
-ablak.mainloop()
+if __name__ == "__main__":
+    ablak = tk.Tk()
+    jatek = Halallabirintus(ablak)
+    ablak.mainloop()
