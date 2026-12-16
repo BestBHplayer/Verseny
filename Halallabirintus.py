@@ -28,10 +28,9 @@ print("A szerencse dobás eredménye:", szerencse)
 doboKocka = 0
 
 input("Nyomj egy gombot hogy két kockával a teremtmény nevében dobj támadó erőért!")
-methodusok.enemyTamadoero(enemyTAMADOERO)
+enemyTAMADOERO = methodusok.enemyTamadoero(enemyTAMADOERO)
 print("A teremtmény támadó ereje:", enemyTAMADOERO)
 
-
 input("Nyomj egy gombot hogy két kockával a te nevedben dobj támadó erőért!")
-methodusok.tamadoero()
+tamadoero = methodusok.tamadoero(ugyesseg)
 print("A te támadó erőd:", tamadoero)

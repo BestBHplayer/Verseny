@@ -5,22 +5,19 @@ ugyesseg = 0
 enemyTAMADOERO = 0
 
 def enemyTamadoero(enemyTAMADOERO):
-    enemyTAMADOERO = 0
     enemyUGYESSEG = random.randint(0, 10)
-    dobas(doboKocka)
-    enemyUGYESSEG += doboKocka
-    dobas(doboKocka)
-    enemyUGYESSEG += doboKocka
-    enemyTAMADOERO += enemyUGYESSEG
+    enemyUGYESSEG += dobas(doboKocka)
+    enemyUGYESSEG += dobas(doboKocka)
+    return enemyUGYESSEG
 
-def tamadoero():
-    input("Nyomj egy gombot a támadóerő dobáshoz két kockával!")
-    dobas(doboKocka)
-    tamadoero+= doboKocka+ugyesseg
-    dobas(doboKocka)
-    tamadoero+=doboKocka
+def tamadoero(ugyesseg):
+    eredmeny = dobas(doboKocka) + ugyesseg
+    eredmeny += dobas(doboKocka)
+    return eredmeny
 
 def dobas(doboKocka):
     doboKocka = random.randint(1, 6)
     return doboKocka
 
+enemyTAMADOERO = enemyTamadoero(enemyTAMADOERO)
+print("A teremtmény támadó ereje:", enemyTAMADOERO)
