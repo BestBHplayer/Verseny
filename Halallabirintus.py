@@ -9,7 +9,7 @@ szerencse = 0
 
 enemyTAMADOERO = 0
 tamadoero = 0
-enemyELETERO = 0
+enemyELETERO = 7
 kockazat = 0
 sebzes = 2
 nyert = False
@@ -32,12 +32,6 @@ if lapozas != 270 and lapozas != 66:
 if lapozas == 270:
     methodusok.pg270()
     lapozas = int(input("\nLapozz a 66-ra. "))
-
-
-    
-
-
-enemyELETERO = random.randint(5, 7)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az életerő dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
