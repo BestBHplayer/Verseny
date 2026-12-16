@@ -18,7 +18,7 @@ def dobas(doboKocka):
 
 
 def enemyTamadoero(enemyTAMADOERO=0):
-    enemyUGYESSEG = random.randint(0, 10)
+    enemyUGYESSEG = 7
     enemyUGYESSEG += dobas(doboKocka)
     enemyUGYESSEG += dobas(doboKocka)
     enemyTAMADOERO += enemyUGYESSEG

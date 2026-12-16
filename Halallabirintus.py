@@ -14,7 +14,7 @@ szerencse = 0
 
 enemyTAMADOERO = 0
 tamadoero = 0
-enemyELETERO = 0
+enemyELETERO = 7
 kockazat = 0
 sebzes = 2
 nyert = False
@@ -38,43 +38,24 @@ elif lapozas == 270:
     methodusok.pg270(ablak)
     lapozas = int(input("\nLapozz a 66-ra. "))
 
-
-    
-
-
-enemyELETERO = random.randint(5, 7)
-
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az életerő dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 eletero = doboKocka + 6
-
-
-input("Nyomj egy gombot az életerő dobáshoz!")
-eletero = methodusok.dobas(doboKocka) + 6
 print("Az életerő dobás eredménye:", eletero)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot az ügyesség dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 ugyesseg = doboKocka + 6
-
-
-input("\nNyomj egy gombot az ügyesség dobáshoz!")
-ugyesseg = methodusok.dobas(doboKocka) + 6
 print("Az ügyesség dobás eredménye:", ugyesseg)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot a szerencse dobáshoz!")
 doboKocka = methodusok.dobas(doboKocka)
 szerencse = doboKocka + 6
-
-
-input("\nNyomj egy gombot a szerencse dobáshoz!")
-szerencse = methodusok.dobas(doboKocka) + 6
 print("A szerencse dobás eredménye:", szerencse)
 
 methodusok.nyomj_barmely_gombot("Nyomj egy gombot hogy két kockával a teremtmény nevében dobj támadó erőért!")
 
 
-input("\nNyomj egy gombot, hogy két kockával a teremtmény nevében dobj támadóerőért!")
 enemyTAMADOERO = methodusok.enemyTamadoero(enemyTAMADOERO)
 print("A teremtmény támadóereje:", enemyTAMADOERO)
 
@@ -118,9 +99,8 @@ elif tamadoero < enemyTAMADOERO:
 if nyert:
     print("Felhasználhatod a szerencséd hogy tovabbi sebeket ejts a teremtményen de ne feledd minden eggyes használat után csökken a szerencséd!")
     enemyELETERO -= sebzes
-    valasz = methodusok.valassz_gombot("Nyomj 1-est ha szeretnél szerencsét próbálni és 2 kockával dobni, vagy 2-est ha nem!")
-    kockazat = int(valasz) if valasz else 0
-    if kockazat == 1:
+    valasz = methodusok.kerdez_igen_nem("Szeretnél szerencsét próbálni? Írd be: igen vagy nem: ")
+    if valasz == "igen":
         doboKocka += methodusok.dobas(doboKocka)
         doboKocka += methodusok.dobas(doboKocka)
         if doboKocka < szerencse:
@@ -131,19 +111,16 @@ if nyert:
             print("Sajnos nem volt szerencséd!")
             szerencse -= 1
             enemyELETERO -= 1
-    elif kockazat == 2:
+    elif valasz == "nem":
         print("Nem próbáltad meg a szerencséd!")
-    else:
-        print("Nem nyomtál 1-est vagy 2-est ezért nem próbáltad meg a szerencséd!")
 
     kockazat = 0
 else:
     print("Sajnos a teremtmény erősebb volt, mint te, így megsebezett!")
     eletero -= sebzes
     print("Felhasználhatod a szerencséd hogy csökkentsd a támadást de lehet rosszul fog elsülni ne feledd minden eggyes használat utaán csökken a szerencséd!")
-    valasz = methodusok.valassz_gombot("Nyomj 1-est ha szeretnél szerencsét próbálni és 2 kockával dobni, vagy 2-est ha nem!")
-    kockazat = int(valasz) if valasz else 0
-    if kockazat == 1:
+    valasz = methodusok.kerdez_igen_nem("Szeretnél szerencsét próbálni? Írd be: igen vagy nem: ")
+    if valasz == "igen":
         doboKocka += methodusok.dobas(doboKocka)
         doboKocka += methodusok.dobas(doboKocka)
         if doboKocka < szerencse:
@@ -154,10 +131,8 @@ else:
             print("Sajnos nem volt szerencséd!")
             szerencse -= 1
             enemyELETERO -= 1
-    elif kockazat == 2:
+    elif valasz == "nem":
         print("Nem próbáltad meg a szerencséd!")
-    else:
-        print("Nem nyomtál 1-est vagy 2-est ezért nem próbáltad meg a szerencséd!")
 
     kockazat = 0
 
