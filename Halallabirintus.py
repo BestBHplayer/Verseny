@@ -33,5 +33,5 @@ print("A teremtmény támadó ereje:", enemyTAMADOERO)
 
 
 input("Nyomj egy gombot hogy két kockával a te nevedben dobj támadó erőért!")
-methodusok.tamadoero()
+methodusok.tamadoero(tamadoero)
 print("A te támadó erőd:", tamadoero)
